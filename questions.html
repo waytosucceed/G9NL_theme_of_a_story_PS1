@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Questions</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/x-icon" href="Logo_last.png">
+  <script src="./questions.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.7.0/dist/confetti.browser.min.js"></script>
+
+</head>
+<style>
+  .container{
+    width: 87%;
+  }
+  #question {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  color: black;
+  font-size: 1rem;
+  text-align: center;
+  border-radius: 5px;
+  font-weight: 500;
+  font-size: larger;
+}
+</style>
+<body>
+  <!-- <audio id="cheers">
+    <source src="cheers.mp3" type="audio/mpeg">
+  </audio> -->
+  <!-- <audio id="points" src="Points.mp3"></audio>
+  <audio id="fail" src="fail.mp3"></audio> -->
+  <audio id="submit-sound" src="./assests/sounds/submit.mp3"></audio>
+  <header class="header">
+    <img src="./assests/logo/Logo.png" alt="Logo" class="logo">
+    <span><img src="./assests/logo/header.png" alt="Header" class="header-image"></span>
+  </header>
+  <main class="container">
+    <h1 id="heading" class="text-center"></h1>
+    <div id="buttonContainer" class="text-center"></div>
+    <div style="text-align: center; margin: 10px;">
+    <button class="modal-btn btn " data-toggle="modal" data-target="#storyModal">Click here to read paragraph</button>
+  </div>
+    <div class="row maindiv">
+      <!-- <div class="col-lg-1 col-md-1 col-sm-1 col-xs-1 numdiv">
+        <p id="numdiv"></p>
+      </div> -->
+      <div class="col-lg-5 col-md-5 col-sm-5 col-xs-5 imgdiv" id="picdiv">
+        <!-- <img id="math_ques" src="Math Question.jpg" class="img-responsive"> -->
+        <div id="question"></div>
+      </div>
+      <div id="questiondiv" class="col-lg-7 col-md-7 col-sm-7 col-xs-7">
+        
+        <br>
+        <div class="menu" id="head">
+          <ul id="options"></ul>
+        </div>
+        <button id="subbtn" class="btn btn-success" onclick="checkAnswer()">Submit Answer</button>
+        <button id="nextbtn" class="btn btn-primary" onclick="newques()" style="display:none">Next</button>
+        <p id="result"></p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div id="storyModal" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title">The Open Boat - by Stephen Crane
+          </h3>
+        </div>
+        <div class="modal-body">
+          <p>None of them could look far across the sea. The horizon was hidden by great gray waves, lifting themselves with slow strength, each rising like a wall before crashing into valleys that seemed bottomless. The men in the boat knew little of where they were; their world narrowed to the frail craft, the hostile water, and the low sky.
+
+<br><br>The dinghy itself was scarcely large enough to hold them. It rocked uneasily, each shift threatening to spill them into the ocean. The oarsman, at the oars, pulled with a tireless rhythm. His strokes were even, deliberate, though his arms ached. Beside him sat the correspondent, who sometimes took his turn at rowing, sharing in the silent labour. The captain, injured and weak, lay in the stern, his voice low yet steady, guiding their efforts. The cook bailed water with an iron pot, working steadily so the boat would not sink beneath them.
+
+<br><br>No man spoke of it, but each understood that their chances were slim. The shore was somewhere beyond the endless waves, but how distant, none could say. They rowed because to stop would be to surrender, and no man was yet willing to yield to the sea.
+
+<br><br>Hour followed hour. The light shifted, casting silver along the crests and then fading to a dusky gloom. At times, the men exchanged brief remarks—words about food, rescue, or the look of the coastline glimpsed in the distance—but these words were more to keep courage alive than to pass knowledge. In truth, they knew little, and the sea mocked them with its shifting face.
+
+<br><br>They discovered a current pulling them southward, and though land appeared at moments, the breakers near the coast were furious. To attempt landing there would mean certain destruction, for the dinghy would be hurled against the rocks. So they waited, hungry and weary, trusting that their endurance might grant them another chance.
+
+<br><br>During the long night the correspondent and the oarsman rowed in turns, their arms moving as though mechanical. The stars wheeled overhead, cold and indifferent. The captain, propped in the stern, kept his eyes fixed on the dark horizon, his quiet presence giving the men direction though his body failed him. The cook slumped in exhaustion yet kept his pot ready, always vigilant against the leaking water.
+
+<br><br>At dawn, the men saw the land again. A lighthouse stood on the coast, distant yet visible, and with it came a surge of hope. But as the day lengthened, no help arrived. The figures on the shore were too far to understand the peril; they might have taken the boat for a mere fishing craft. The men cursed quietly, though not with anger at the watchers. It was the sea itself they despised, the vast force that mocked their efforts and their weakness.
+
+<br><br>As the second night approached, fatigue weighed heavily upon them. Yet in their weariness, the men discovered a strange companionship. Each knew the thoughts of the others without words: the nearness of death, the longing for rest, the stubborn refusal to abandon hope. In those hours, the correspondent felt the weight of a truth pressing upon him—that nature does not concern itself with the lives of men. It is vast, unconcerned, neither cruel nor kind, and man must face it with his own strength alone.
+
+<br><br>When morning came again, the men realised they could endure no longer. The breakers near shore, though terrifying, offered the only path to land. They agreed to risk it. The captain gave quiet instructions; the oarsman and correspondent rowed with every last reserve of power; the cook clutched the boat’s side, his eyes wide with fear.
+
+<br><br>The dinghy struck the surf and capsized. The men were thrown into the cold, violent water. Each struggled desperately, fighting the waves. The correspondent, battered and choking, caught sight of the oarsman swimming strongly ahead. He envied that strength even as he battled toward the beach.
+
+<br><br>At last, with lungs burning and limbs heavy, the correspondent felt the sand beneath him. He crawled forward, gasping, until strong hands from the shore pulled him to safety. The cook and the captain were rescued as well, half-drowned but alive. But the oarsman, who had rowed the hardest, who had been most steadfast in labour, was found face down upon the sand, dead.
+
+<br><br>When night fell, the survivors lay upon the shore, listening to the roar of the waves. The sea still thundered, indifferent to their struggle. They had fought, suffered, and endured, and though they lived, they understood its lesson: that nature is vast and unconcerned, and that in its presence man’s only dignity is courage and fellowship.
+</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+</html>
